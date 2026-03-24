@@ -1,0 +1,2 @@
+# triada
+App Tríada · EECC
